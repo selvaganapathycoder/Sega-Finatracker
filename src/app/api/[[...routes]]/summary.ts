@@ -5,7 +5,7 @@ import { and, desc, eq, gte, lt, lte, sql, sum } from "drizzle-orm";
 import { Hono } from "hono";
 import { z } from "zod";
 
-import { db } from "@/src/db/dirzzle";
+import { db } from "@/src/db/drizzle";
 import { accounts, categories, transactions } from "@/src/db/schema";
 import { calculateChangePercentage, fillMissingDays } from "@/src/lib/utils";
 

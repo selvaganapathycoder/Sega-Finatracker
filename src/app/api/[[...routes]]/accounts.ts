@@ -1,4 +1,4 @@
-import { db } from "@/src/db/dirzzle";
+import { db } from "@/src/db/drizzle";
 import { accounts, insertAccountSchema } from "@/src/db/schema";
 import { clerkMiddleware, getAuth } from "@hono/clerk-auth";
 import { zValidator } from "@hono/zod-validator";

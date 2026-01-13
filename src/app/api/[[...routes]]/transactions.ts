@@ -1,4 +1,4 @@
-import { db } from "@/src/db/dirzzle";
+import { db } from "@/src/db/drizzle";
 import {
   accounts,
   categories,
